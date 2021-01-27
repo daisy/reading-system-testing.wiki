@@ -1,4 +1,4 @@
-To add an issue to the tracker,
+To add an issue about the accessibility of a reading experience to the tracker,
 [create a new issue using our template](https://github.com/daisy/reading-system-testing/issues/new?assignees=&labels=&template=custom.md&title=Descriptive+name+for+the+issue%2C+e.g.+%22Linking+problem+with+Jaws+using+Bookshelf+Online+using+Chrome%22).
 
 The template will prompt you to supply the following information:
